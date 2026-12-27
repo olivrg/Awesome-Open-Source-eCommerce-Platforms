@@ -62,6 +62,7 @@
 | [Aimeos-Laravel](https://github.com/aimeos/aimeos-laravel)              |                  Aimeos is a professional, full-featured and ultra fast e-commerce package for Laravel                   |   Laravel   |
 | [Avored](https://github.com/avored/laravel-ecommerce)                   |                                      Avored is a Laravel Open Source Shopping Cart                                       |   Laravel   |
 | [Bagisto](https://github.com/bagisto/bagisto)                           |            A Free and Opensource laravel eCommerce framework built for all to build and scale your business.             |   Laravel   |
+| [CoreCommerce](https://github.com/coordinatescms-ai/CoreCommerce) | Lightweight, self-hosted open-source e-commerce platform built with pure PHP 8.1+, Twig, and Tailwind CSS with built-in multi-language support. | None |
 | [Magento Open source](https://magento.com/products/magento-open-source) | Magento Open Source eCommerce delivers the features you need to build and grow a unique online store from the ground up. |   Magento   |
 | [Opencart](https://github.com/opencart/opencart)                        |              A free shopping cart system. OpenCart is an open source PHP-based online e-commerce solution.               |  Opencart   |
 | [OroCommerce](https://github.com/oroinc/orocommerce-application)        |                                  An open-source Business to Business Commerce platform.                                  | OroCommerce |
